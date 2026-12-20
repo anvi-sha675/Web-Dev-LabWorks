@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Registration Form</title>
+
+    <style type="text/css">
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .container{
+            width: 400px;
+            margin: 50px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input{
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        input[type="submit"]{
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        h2{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form action="prac11.php" method="post">
+        
+        <label>Name</label>
+        <input type="text" name="name" required="required" />
+
+        <label>Email</label>
+        <input type="email" name="email" required="required" />
+
+        <label>Password</label>
+        <input type="password" name="password" required="required" />
+
+        <label>Phone</label>
+        <input type="text" name="phone" required="required" />
+
+        <input type="submit" value="Register" />
+
+    </form>
+</div>
+
+</body>
+</html>

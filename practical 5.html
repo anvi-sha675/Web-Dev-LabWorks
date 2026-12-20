@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 5 - Screen Output, Keyboard Input & Loops</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            min-height: 100vh;
+            padding: 30px;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #444;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        button {
+            padding: 8px 15px;
+            margin: 6px 4px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: 0.3s ease;
+            background: #667eea;
+            color: white;
+        }
+
+        button:hover {
+            background: #5a67d8;
+            transform: scale(1.05);
+        }
+
+        input {
+            padding: 8px;
+            margin: 6px 4px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            width: 200px;
+        }
+
+        .output-box {
+            background: #f1f3f6;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 6px;
+            min-height: 40px;
+            white-space: pre-line;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: white;
+            font-weight: 500;
+            font-size: 16px;
+        }
+    </style>
+
+    <script>
+        // SCREEN OUTPUT FUNCTIONS
+        function showAlert() {
+            alert("Hello! This is an alert box.");
+        }
+
+        function showInnerText() {
+            document.getElementById("output").innerText =
+                "Text displayed using innerText!";
+        }
+
+        function showConsole() {
+            console.log("Hello from console!");
+            document.getElementById("output").innerText =
+                "Check console (Press F12)";
+        }
+
+        // KEYBOARD INPUT FUNCTIONS
+        function promptInput() {
+            let name = prompt("Enter your name:");
+            if (name) {
+                document.getElementById("inputResult").innerText =
+                    `Hello, ${name}! Welcome`;
+            }
+        }
+
+        function readInput() {
+            let name = document.getElementById("nameInput").value;
+            document.getElementById("inputResult").innerText =
+                name ? `Hello, ${name}!` : "Please enter your name!";
+        }
+
+        // LOOP FUNCTIONS
+        function forLoop() {
+            let n = parseInt(document.getElementById("num").value) || 5;
+            let text = `Multiplication Table of ${n}\n`;
+            for (let i = 1; i <= 10; i++) {
+                text += `${n} × ${i} = ${n * i}\n`;
+            }
+            document.getElementById("result").innerText = text;
+        }
+
+        function whileLoop() {
+            let n = parseInt(document.getElementById("num").value) || 5;
+            let text = "While Loop Counting:\n";
+            let i = 1;
+            while (i <= n) {
+                text += `Number: ${i}\n`;
+                i++;
+            }
+            document.getElementById("result").innerText = text;
+        }
+
+        function doWhileLoop() {
+            let n = parseInt(document.getElementById("num").value) || 5;
+            let text = "Do-While Loop Counting:\n";
+            let i = 1;
+            do {
+                text += `Counting: ${i}\n`;
+                i++;
+            } while (i <= n);
+            document.getElementById("result").innerText = text;
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>Practical 5: Screen Output, Keyboard Input & Loops</h1>
+
+    <div class="container">
+
+        <!-- Screen Output -->
+        <div class="card">
+            <h2>1️ Screen Output</h2>
+            <button onclick="showAlert()">Alert Box</button>
+            <button onclick="showInnerText()">Inner Text</button>
+            <button onclick="showConsole()">Console Log</button>
+            <div class="output-box" id="output">
+                Output will appear here...
+            </div>
+        </div>
+
+        <!-- Keyboard Input -->
+        <div class="card">
+            <h2>2️ Keyboard Input</h2>
+            <button onclick="promptInput()">Using prompt()</button>
+            <br><br>
+            <input type="text" id="nameInput" placeholder="Enter your name">
+            <button onclick="readInput()">Read Input</button>
+            <div class="output-box" id="inputResult">
+                Your input will appear here...
+            </div>
+        </div>
+
+        <!-- Loops -->
+        <div class="card">
+            <h2>3️ Loops</h2>
+            <input type="number" id="num" placeholder="Enter a number">
+            <button onclick="forLoop()">For Loop</button>
+            <button onclick="whileLoop()">While Loop</button>
+            <button onclick="doWhileLoop()">Do-While Loop</button>
+            <div class="output-box" id="result">
+                Loop output will appear here...
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        Name: Anvesha
+    </footer>
+
+</body>
+
+</html>

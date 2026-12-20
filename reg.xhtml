@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <title>Student Registration</title>
+</head>
+
+<body>
+
+    <h1>student reg</h1>
+
+    <form action="reg.php" method="post">
+
+        <label>name</label>
+        <input type="text" name="fullname" placeholder="enter name" />
+        <br />
+
+        <label>password</label>
+        <input type="password" name="pass" placeholder="enter pss" />
+        <br />
+
+        <label>Address</label>
+        <textarea name="addr"></textarea>
+        <br />
+
+        <label>email</label>
+        <input type="email" name="email" />
+        <br />
+
+        <label>gender</label>
+
+        <input type="radio" name="gender" value="female" />female
+
+        <input type="radio" name="gender" value="male" />male
+
+        <br />
+
+        <label>dob</label>
+        <input type="date" name="dob" />
+        <br />
+
+        <label>phone</label>
+        <input type="tel" name="phone" />
+        <br />
+
+        <label>country</label>
+
+        <select name="country">
+            <option value="india">india</option>
+            <option value="usa">usa</option>
+            <option value="japan">japan</option>
+        </select>
+
+        <br />
+
+        <input type="submit" name="register" value="register" class="btn" />
+
+        <input type="reset" value="reset" class="btn" />
+
+    </form>
+
+</body>
+
+</html>
