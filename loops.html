@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+  <head>
+    <title>JavaScript Loops Example</title>
+  </head>
+
+  <body>
+    <h1>JavaScript Loop Demonstration</h1>
+
+    <label>Enter number of elements:</label>
+    <input type="number" id="num" />
+    <button onclick="runLoops()">Run Loops</button>
+
+    <h2>For Loop</h2>
+    <p id="forLoop"></p>
+
+    <h2>While Loop</h2>
+    <p id="whileLoop"></p>
+
+    <h2>Do While Loop</h2>
+    <p id="doWhileLoop"></p>
+
+    <h2>For In Loop</h2>
+    <p id="forInLoop"></p>
+
+    <h2>For Of Loop</h2>
+    <p id="forOfLoop"></p>
+
+    <script>
+      function runLoops() {
+        let n = document.getElementById("num").value;
+        let arr = [];
+
+        // create array of numbers
+        for (let i = 1; i <= n; i++) {
+          arr.push(i);
+        }
+
+        // FOR LOOP
+        let forResult = "";
+        for (let i = 0; i < arr.length; i++) {
+          forResult += arr[i] + " ";
+        }
+        document.getElementById("forLoop").innerHTML = forResult;
+
+        // WHILE LOOP
+        let j = 0;
+        let whileResult = "";
+        while (j < arr.length) {
+          whileResult += arr[j] + " ";
+          j++;
+        }
+        document.getElementById("whileLoop").innerHTML = whileResult;
+
+        // DO WHILE LOOP
+        let k = 0;
+        let doResult = "";
+        do {
+          doResult += arr[k] + " ";
+          k++;
+        } while (k < arr.length);
+
+        document.getElementById("doWhileLoop").innerHTML = doResult;
+
+        // FOR IN LOOP
+        let inResult = "";
+        for (let index in arr) {
+          inResult += arr[index] + " ";
+        }
+        document.getElementById("forInLoop").innerHTML = inResult;
+
+        // FOR OF LOOP
+        let ofResult = "";
+        for (let value of arr) {
+          ofResult += value + " ";
+        }
+        document.getElementById("forOfLoop").innerHTML = ofResult;
+      }
+    </script>
+  </body>
+</html>

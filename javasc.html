@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function showalert(){
+            alert("hello from alert");
+        }
+        function innertext(){
+            document.getElementById("out").innerText="hello from inner text";
+        }
+        function showconsole(){
+            console.log("console message");
+            document.getElementById("out").innerText="chq console";
+        }
+        function readinput(){
+            let n= document.getElementById("name").value;
+            document.getElementById("inputout").innerText="hello"+n;
+        }
+        function promptinput(){
+            let n= prompt("enter name");
+            document.getElementById("inputout").innerText="hello"+n;
+        }
+        function forloop(){
+            let text="";
+            for(let i=0;i<5;i++){
+                text+=i+" ";
+            }
+            document.getElementById("loop").innerText=text;
+        }
+        function whileloop(){
+            let text="";
+            let i=1;
+            while(i<=5){
+                text+=i+" ";
+                i++;
+            }
+            document.getElementById("loop").innerText=text;
+        }
+        function dowhileloop(){
+            let text="";
+            let i=1;
+            do{
+                text+=i+" ";
+                i++;
+            }while(i<=5);
+        }
+    </script>
+</head>
+<body>
+    <div>
+        <h1>screen op</h1>
+        <button onclick="showalert()">alert</button>
+        <button onclick="innertext()">inner text</button>
+        <button onclick="showconsole()">console</button>
+        <div class="output" id="out"></div>
+    </div>
+
+    <div>
+        <button onclick="readinput()">readinput</button>
+        <input type="text" name="readinp" id="name">
+        <button onclick="promptinput()">promptinput</button>
+        <div class="output" id="inputout"></div>
+    </div>
+
+    <div>
+        <button onclick="forloop()">for</button>
+        <button onclick="whileloop()">while</button>
+        <button onclick="dowhileloop()">dowhile</button>
+        <div class="output" id="loop"></div>
+    </div>
+</body>
+</html>
