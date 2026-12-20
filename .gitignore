@@ -1,0 +1,32 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Backup files
+*~
+*.bak
+*.old
+
+# Environment and sensitive files
+.env
+.env.*
+!.env.example
+
+# Dependencies (if added later)
+/node_modules/
+/vendor/
+
+# PHP local configuration
+php.ini
