@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Handling Demo</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+        #box {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 20px auto;
+            line-height: 100px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>JavaScript Event Handling</h2>
+
+<!-- Click Event -->
+<button onclick="handleClick()">Click Me</button>
+
+<!-- Mouse Events -->
+<div id="box" onmouseover="mouseOver()" onmouseout="mouseOut()">
+    Hover over me
+</div>
+
+<!-- Keyboard Event -->
+<input type="text" placeholder="Type something" onkeypress="keyPress()">
+
+<!-- Input Event -->
+<input type="text" placeholder="Live input" oninput="liveInput(this)">
+
+<p id="output"></p>
+
+<script>
+    function handleClick() {
+        document.getElementById("output").innerHTML = "Button Clicked!";
+    }
+
+    function mouseOver() {
+        document.getElementById("box").style.backgroundColor = "yellow";
+    }
+
+    function mouseOut() {
+        document.getElementById("box").style.backgroundColor = "lightblue";
+    }
+
+    function keyPress() {
+        document.getElementById("output").innerHTML = "Key Pressed!";
+    }
+
+    function liveInput(element) {
+        document.getElementById("output").innerHTML = "You typed: " + element.value;
+    }
+</script>
+
+</body>
+</html>
