@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+  <head>
+    <title>All Form Elements Example</title>
+  </head>
+
+  <body>
+    <h2>Student Registration Form</h2>
+
+    <form action="#" method="post">
+      <!-- Text Input -->
+      <label>Full Name:</label>
+      <input
+        type="text"
+        name="fullname"
+        placeholder="Enter your name"
+      /><br /><br />
+
+      <!-- Password -->
+      <label>Password:</label>
+      <input type="password" name="password" /><br /><br />
+
+      <!-- Email -->
+      <label>Email:</label>
+      <input type="email" name="email" /><br /><br />
+
+      <!-- Number -->
+      <label>Age:</label>
+      <input type="number" name="age" min="1" max="100" /><br /><br />
+
+      <!-- Date -->
+      <label>Date of Birth:</label>
+      <input type="date" name="dob" /><br /><br />
+
+      <!-- Time -->
+      <label>Preferred Time:</label>
+      <input type="time" name="time" /><br /><br />
+
+      <!-- Color -->
+      <label>Favorite Color:</label>
+      <input type="color" name="color" /><br /><br />
+
+      <!-- Range -->
+      <label>Skill Level:</label>
+      <input type="range" name="skill" min="0" max="10" /><br /><br />
+
+      <!-- Radio Buttons -->
+      <label>Gender:</label>
+      <input type="radio" name="gender" value="male" /> Male
+      <input type="radio" name="gender" value="female" /> Female<br /><br />
+
+      <!-- Checkboxes -->
+      <label>Hobbies:</label>
+      <input type="checkbox" name="hobby" value="reading" /> Reading
+      <input type="checkbox" name="hobby" value="sports" /> Sports
+      <input type="checkbox" name="hobby" value="music" /> Music<br /><br />
+
+      <!-- Dropdown -->
+      <label>Country:</label>
+      <select name="country">
+        <option value="">Select</option>
+        <option value="india">India</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option></select
+      ><br /><br />
+
+      <!-- Textarea -->
+      <label>Address:</label><br />
+      <textarea name="address" rows="4" cols="30"></textarea><br /><br />
+
+      <!-- File Upload -->
+      <label>Upload Photo:</label>
+      <input type="file" name="photo" /><br /><br />
+
+      <!-- URL -->
+      <label>Website:</label>
+      <input type="url" name="website" /><br /><br />
+
+      <!-- Search -->
+      <label>Search:</label>
+      <input type="search" name="search" /><br /><br />
+
+      <!-- Telephone -->
+      <label>Phone:</label>
+      <input type="tel" name="phone" /><br /><br />
+
+      <!-- Datalist -->
+      <label>Choose Browser:</label>
+      <input list="browsers" />
+      <datalist id="browsers">
+        <option value="Chrome"></option>
+        <option value="Firefox"></option>
+        <option value="Edge"></option>
+        <option value="Safari"></option></datalist
+      ><br /><br />
+
+      <!-- Hidden -->
+      <input type="hidden" name="userid" value="12345" />
+
+      <!-- Buttons -->
+      <input type="submit" value="Submit" />
+      <input type="reset" value="Reset" />
+      <button type="button">Click Me</button>
+    </form>
+  </body>
+</html>
